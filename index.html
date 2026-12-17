@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sanzou0 — Produk Digital &amp; Jasa Kreatif Berbahasa Indonesia</title>
+<meta name="description" content="Template Excel & Notion, CV ATS, prompt AI, planner, modul edit video, dan jasa editing video, thumbnail, website, AI automation. Sample gratis, garansi revisi, pembayaran ber-escrow.">
+<meta property="og:title" content="sanzou0 — Produk Digital & Jasa Kreatif">
+<meta property="og:description" content="Produk digital siap pakai berbahasa Indonesia + jasa editing. Sample gratis sebelum beli.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='800' text-anchor='middle' fill='%230b1020'%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"sanzou0","description":"Produk digital dan jasa kreatif berbahasa Indonesia","email":"oxhanzo@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Bogor","addressRegion":"Jawa Barat","addressCountry":"ID"}}
+</script>
+<style>
+:root{
+  --bg:#0b1020;--bg2:#0f1730;--card:#141d38;--card2:#182242;--line:#26335e;
+  --txt:#f4f7ff;--mut:#b6c2e0;--dim:#8fa0c4;
+  --acc:#38bdf8;--acc2:#a78bfa;--acc3:#34d399;--gold:#fbbf24;
+  --grad:linear-gradient(92deg,var(--acc),var(--acc2));
+  --r:18px;--shadow:0 18px 50px rgba(0,0,0,.45);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 520px at 85% -10%,rgba(167,139,250,.22),transparent 60%),radial-gradient(900px 480px at -10% 0%,rgba(56,189,248,.18),transparent 55%),var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#111;padding:10px 16px;font-weight:700;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+section{padding:72px 0 8px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:0 0 10px}
+.lead{color:var(--mut);max-width:720px;margin:0 0 28px;font-size:1.05rem}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.35);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,16,32,.82);border-bottom:1px solid rgba(38,51,94,.7)}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;color:var(--txt);text-decoration:none}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#0b1020;font-weight:900}
+.nav nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 12px;border-radius:10px}
+.nav nav a:hover{color:var(--txt);background:rgba(255,255,255,.06)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--grad);color:#0b1020;font-weight:800;padding:13px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;box-shadow:0 10px 28px rgba(56,189,248,.28);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(167,139,250,.35)}
+.btn.ghost{background:transparent;color:var(--txt);border:1.5px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--acc)}
+.btn.small{padding:10px 18px;font-size:.95rem}
+.btn.block{width:100%}
+/* hero */
+.hero{padding:76px 0 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.7rem);margin:0 0 18px}
+.hero p.sub{color:var(--mut);font-size:1.14rem;max-width:560px;margin:0 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;color:var(--dim);font-size:.92rem}
+.trust b{color:var(--txt);display:block;font-size:1.25rem;line-height:1.2}
+.mock{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.mock::before{content:"";position:absolute;inset:-40% -20% auto;height:220px;background:radial-gradient(closest-side,rgba(56,189,248,.35),transparent);pointer-events:none}
+.mock-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;position:relative}
+.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;background:#334155;display:block}
+.dots i:nth-child(1){background:#f87171}.dots i:nth-child(2){background:var(--gold)}.dots i:nth-child(3){background:var(--acc3)}
+.mock-title{font-weight:800}
+.mock-row{display:flex;justify-content:space-between;gap:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:13px 15px;margin-bottom:10px;position:relative}
+.mock-row small{color:var(--dim);display:block}
+.pill{font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;background:rgba(52,211,153,.15);color:var(--acc3);white-space:nowrap;height:fit-content}
+.pill.blue{background:rgba(56,189,248,.15);color:var(--acc)}
+.bar{height:10px;border-radius:99px;background:#1e2a4d;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;width:72%;background:var(--grad);border-radius:99px}
+/* strip */
+.strip{margin-top:44px;border-block:1px solid var(--line);padding:16px 0;color:var(--dim);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.82rem;display:flex;gap:14px;flex-wrap:wrap;justify-content:center;text-align:center}
+.strip span::after{content:"•";margin-left:14px;color:var(--acc)}
+.strip span:last-child::after{content:""}
+/* filters + cards */
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 24px}
+.filters button{background:transparent;color:var(--mut);border:1.5px solid var(--line);padding:8px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.92rem}
+.filters button[aria-pressed="true"]{background:var(--grad);color:#0b1020;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
+.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:8px;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.55)}
+.card .icon{width:46px;height:46px;border-radius:13px;background:rgba(56,189,248,.12);display:grid;place-items:center;font-size:1.35rem}
+.card h3{margin:4px 0 0;font-size:1.13rem}
+.card p{color:var(--mut);margin:0;font-size:.96rem;flex:1}
+.card ul{margin:0;padding-left:18px;color:var(--mut);font-size:.92rem}
+.tag{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.price{font-size:1.45rem;font-weight:900}
+.price small{font-size:.85rem;color:var(--dim);font-weight:600}
+.card.featured{border:1.5px solid transparent;background:linear-gradient(var(--card2),var(--card)) padding-box,var(--grad) border-box;position:relative}
+.badge{position:absolute;top:-13px;right:18px;background:var(--gold);color:#111;font-size:.75rem;font-weight:900;padding:4px 12px;border-radius:999px}
+/* subscription */
+.sub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:18px;align-items:stretch}
+.sub-card.pop{transform:scale(1.02)}
+.note{background:rgba(56,189,248,.08);border:1px solid rgba(56,189,248,.3);border-left:4px solid var(--acc);border-radius:12px;padding:16px 20px;color:var(--mut);margin-top:22px}
+.note b{color:var(--txt)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#0b1020;font-weight:900;margin-bottom:12px}
+.step h3{margin:0 0 6px}.step p{color:var(--mut);margin:0;font-size:.96rem}
+/* portfolio */
+.pf{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.pf figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.pf img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.pf figcaption{padding:13px 17px;color:var(--mut);font-size:.94rem}
+.pf figcaption b{color:var(--txt);display:block}
+/* guarantee */
+.guarantee{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.guarantee .card p{flex:none}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px 21px;margin-bottom:11px}
+summary{cursor:pointer;font-weight:800;font-size:1.02rem}
+details p{color:var(--mut);margin:10px 0 2px}
+/* cta + footer */
+.cta{margin:76px 0 0;background:linear-gradient(120deg,rgba(56,189,248,.16),rgba(167,139,250,.18));border:1px solid var(--line);border-radius:26px;padding:46px 34px;text-align:center}
+.cta h2{margin-bottom:8px}.cta p{color:var(--mut);max-width:560px;margin:0 auto 24px}
+footer{margin-top:70px;border-top:1px solid var(--line);padding:34px 0 44px;color:var(--dim);font-size:.93rem}
+.foot{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+/* modal */
+dialog{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:20px;padding:30px;max-width:440px;width:calc(100% - 40px);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(4,8,20,.72);backdrop-filter:blur(4px)}
+dialog h3{margin-top:0;font-size:1.3rem}
+dialog p{color:var(--mut)}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:48px}
+  .nav nav{display:none}
+  section{padding-top:54px}
+  .sub-card.pop{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#katalog">Lewati ke katalog produk</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#atas" aria-label="sanzou0 — kembali ke atas"><span class="logo-mark" aria-hidden="true">S</span> sanzou0</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#katalog">Produk</a>
+      <a href="#langganan">Langganan</a>
+      <a href="#jasa">Jasa</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn small" href="#sample" style="margin-left:auto">Sample Gratis</a>
+  </div>
+</header>
+
+<main id="atas" class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span class="eyebrow">● Produk digital &amp; jasa kreatif — Bogor, Indonesia</span>
+      <h1>Kerja lebih rapi, jualan lebih cepat, <span class="grad">tanpa mulai dari nol.</span></h1>
+      <p class="sub">Template, modul, dan pack siap pakai berbahasa Indonesia — plus jasa editing video, thumbnail, website, dan AI automation. Semua dibuat untuk dipakai hari ini juga, bukan dipajang.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#katalog">Lihat Katalog Produk</a>
+        <a class="btn ghost" href="#sample">Minta Sample Gratis</a>
+      </div>
+      <div class="trust" aria-label="Ringkasan kepercayaan">
+        <div><b>16 produk</b>siap unduh</div>
+        <div><b>Sample gratis</b>sebelum beli</div>
+        <div><b>Garansi revisi</b>untuk jasa</div>
+        <div><b>Escrow</b>via platform</div>
+      </div>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="mock-head"><div class="dots"><i></i><i></i><i></i></div><span class="mock-title">Pusat Kendali Freelance</span><span class="pill">Template Notion</span></div>
+      <div class="mock-row"><div>Order video pendek<small>Deadline besok • revisi 1x</small></div><span class="pill blue">Berjalan</span></div>
+      <div class="mock-row"><div>Target tabungan<small>Tracker Excel — progres bulan ini</small><div class="bar"><i></i></div></div><span class="pill">72%</span></div>
+      <div class="mock-row"><div>Invoice UMKM #012<small>Kas + HPP terhitung otomatis</small></div><span class="pill">Lunas</span></div>
+      <div class="mock-row"><div>Konten minggu ini<small>Planner 30 hari + prompt AI</small></div><span class="pill blue">7 terjadwal</span></div>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <span>Template Excel</span><span>Notion</span><span>CV ATS</span><span>Prompt AI</span><span>Edit Video</span><span>Thumbnail</span><span>Website</span><span>AI Automation</span><span>Simulasi Interview</span><span>Editing Persentase</span><span>Teman Curhat</span><span>AI UMKM</span><span>Undangan Digital</span><span>Planner Nikah</span><span>Kelas Mini 7 Hari</span><span>Voiceover AI</span>
+  </div>
+
+  <!-- KATALOG -->
+  <section id="katalog" aria-labelledby="h-katalog">
+    <span class="eyebrow">Katalog</span>
+    <h2 id="h-katalog">Produk digital siap pakai</h2>
+    <p class="lead">Sekali beli, pakai berkali-kali untuk kebutuhan pribadi dan usaha Anda. File terkirim otomatis setelah checkout. Belum yakin? Minta sample gratis dulu — tanpa kewajiban beli.</p>
+    <div class="filters" role="group" aria-label="Saring produk berdasarkan kategori">
+      <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+      <button type="button" data-filter="keuangan" aria-pressed="false">Keuangan &amp; UMKM</button>
+      <button type="button" data-filter="produktivitas" aria-pressed="false">Produktivitas</button>
+      <button type="button" data-filter="karier" aria-pressed="false">Karier &amp; Edukasi</button>
+      <button type="button" data-filter="kreatif" aria-pressed="false">Kreatif &amp; AI</button>
+    </div>
+    <div class="grid" id="products"></div>
+    <p class="note"><b>Cara beli:</b> klik tombol produk → checkout aman di <b>Lynk.id / Mayar</b> (link checkout aktif menyusul saat toko terverifikasi) → file terkirim otomatis ke email Anda. Lisensi pemakaian pribadi/usaha pembeli; dilarang menjual ulang file-nya.</p>
+  </section>
+
+  <!-- LANGGANAN -->
+  <section id="langganan" aria-labelledby="h-langganan">
+    <span class="eyebrow">Langganan</span>
+    <h2 id="h-langganan">Langganan bulanan, produk baru tiap bulan</h2>
+    <p class="lead">Untuk yang mau stok template dan materi terus bertambah tanpa beli satu-satu. Berhenti kapan saja; file yang sudah Anda unduh tetap milik Anda.</p>
+    <div class="sub-grid">
+      <article class="card sub-card">
+        <span class="tag">Starter</span>
+        <div class="price">Rp29.000<small> /bulan</small></div>
+        <ul>
+          <li>2 produk digital baru tiap bulan</li>
+          <li>Akses pack Prompt AI + update-nya</li>
+          <li>Template planner &amp; checklist bulanan</li>
+          <li>Berhenti kapan saja</li>
+        </ul>
+        <button class="btn ghost block" type="button" data-checkout="Langganan Starter Rp29.000/bulan">Mulai Starter</button>
+      </article>
+      <article class="card sub-card featured pop">
+        <span class="badge">Paling dipilih</span>
+        <span class="tag">Pro</span>
+        <div class="price">Rp79.000<small> /bulan</small></div>
+        <ul>
+          <li>Semua produk katalog saat ini</li>
+          <li>4 produk baru tiap bulan</li>
+          <li>Update template Excel &amp; Notion</li>
+          <li>1x konsultasi singkat via chat /bulan</li>
+          <li>Prioritas antrean jasa editing</li>
+        </ul>
+        <button class="btn block" type="button" data-checkout="Langganan Pro Rp79.000/bulan">Mulai Pro</button>
+      </article>
+      <article class="card sub-card">
+        <span class="tag">Bisnis</span>
+        <div class="price">Rp149.000<small> /bulan</small></div>
+        <ul>
+          <li>Semua benefit Pro</li>
+          <li>2 thumbnail / poster tiap bulan</li>
+          <li>1 video pendek (≤60 detik) tiap bulan</li>
+          <li>Lisensi untuk tim kecil (≤5 orang)</li>
+        </ul>
+        <button class="btn ghost block" type="button" data-checkout="Langganan Bisnis Rp149.000/bulan">Mulai Bisnis</button>
+      </article>
+    </div>
+    <p class="note">Pembayaran langganan lewat <b>Lynk.id / Mayar</b> begitu checkout aktif. Tidak ada kontrak jangka panjang dan tidak ada biaya tersembunyi — harga di halaman ini harga final sebelum checkout.</p>
+  </section>
+
+  <!-- JASA -->
+  <section id="jasa" aria-labelledby="h-jasa">
+    <span class="eyebrow">Jasa freelance</span>
+    <h2 id="h-jasa">Butuh dikerjakan? Serahkan ke kami</h2>
+    <p class="lead">Order aman lewat platform ber-escrow (<b>Fiverr / Projects.co.id</b>) — dana Anda ditahan platform sampai hasil Anda terima. Setiap paket termasuk revisi sesuai kesepakatan di awal.</p>
+    <div class="grid">
+      <article class="card"><div class="icon" aria-hidden="true">🎬</div><h3>Edit Video Pendek 9:16</h3><p>Cut rapi, caption terbaca, hook 3 detik pertama, musik bebas lisensi. Siap upload TikTok/Reels/Shorts.</p><div class="price">Rp50–250rb <small>/ $10–50</small></div><button class="btn ghost small" type="button" data-checkout="Jasa Edit Video Pendek">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🖼️</div><h3>Thumbnail &amp; Poster</h3><p>1280×720, teks besar terbaca jelas di layar HP, 2x revisi termasuk.</p><div class="price">Rp25–120rb <small>/ $5–30</small></div><button class="btn ghost small" type="button" data-checkout="Jasa Thumbnail & Poster">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🌐</div><h3>Website Profil / Landing</h3><p>Cepat, mobile-friendly, katalog produk dan tombol order. Siap deploy gratis.</p><div class="price">Rp250rb–1jt</div><button class="btn ghost small" type="button" data-checkout="Jasa Website Profil / Landing">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🤖</div><h3>Jasa AI untuk UMKM</h3><p>Chatbot WhatsApp jawab FAQ 24 jam, katalog produk rapi, caption jualan tinggal posting. Nomor tetap milik Anda.</p><div class="price">Rp300rb–1,5jt <small>/ $25–99</small></div><button class="btn ghost small" type="button" data-checkout="Jasa AI Chatbot & Otomasi">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🎤</div><h3>Simulasi Interview Kerja &amp; Bisnis</h3><p>Latihan seperti interview sungguhan + feedback tertulis yang bisa langsung dipakai. Bank pertanyaan juga tersedia.</p><div class="price">Rp49–149rb <small>/ $5–15</small></div><button class="btn ghost small" type="button" data-checkout="Asisten Simulasi Interview">Order Layanan Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">📈</div><h3>Editing Persentase (Revenue-Share)</h3><p>Tanpa biaya di muka — kami dibayar 10–20% dari pendapatan konten yang kami edit. Syarat &amp; laporan transparan.</p><div class="price">10–20% <small>revenue-share</small></div><button class="btn ghost small" type="button" data-checkout="Jasa Editing Persentase">Ajukan Kerja Sama</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">💬</div><h3>Teman Curhat &amp; Ngobrol Nyaman</h3><p>Sesi chat suportif, hangat, tanpa menghakimi. Privasi dijaga. Bukan terapi medis — batasan jelas di bawah.</p><div class="price">Rp25–99rb <small>/ $3–9</small></div><button class="btn ghost small" type="button" data-checkout="Teman Curhat & Ngobrol Nyaman">Order Sesi Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">📄</div><h3>CV ATS + LinkedIn Makeover</h3><p>CV terbaca sistem ATS, LinkedIn meyakinkan recruiter dalam 10 detik. Tanpa pengalaman palsu.</p><div class="price">Rp49–129rb <small>/ $5–12</small></div><button class="btn ghost small" type="button" data-checkout="CV ATS + LinkedIn Makeover">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">💌</div><h3>Undangan Digital Custom</h3><p>Template elegan kami isikan data, foto, dan musik Anda sampai siap sebar ke tamu.</p><div class="price">Rp99–199rb <small>/ $9–15</small></div><button class="btn ghost small" type="button" data-checkout="Undangan Digital Custom">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🔎</div><h3>Riset &amp; Rangkuman</h3><p>Dokumen panjang jadi inti + poin aksi, setiap klaim disertai sumber. Tanpa data karangan.</p><div class="price">Rp50–200rb <small>/ $5–20</small></div><button class="btn ghost small" type="button" data-checkout="Jasa Riset & Rangkuman">Order Jasa Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">▶️</div><h3>Thumbnail + Judul YouTube Bulanan</h3><p>Pack 4/8/12 thumbnail + opsi judul tiap bulan. Channel konsisten, klik naik.</p><div class="price">Rp79–199rb <small>/ $7–17</small></div><button class="btn ghost small" type="button" data-checkout="Thumbnail + Judul YouTube Bulanan">Order Pack Ini</button></article>
+      <article class="card"><div class="icon" aria-hidden="true">🎙️</div><h3>Voiceover AI + Subtitle</h3><p>Suara jernih + subtitle sinkron untuk channel faceless &amp; video produk. Label AI jujur.</p><div class="price">Rp50–100rb <small>/ $5–9 per video</small></div><button class="btn ghost small" type="button" data-checkout="Voiceover AI + Subtitle">Order Jasa Ini</button></article>
+    </div>
+  </section>
+
+  <!-- LAYANAN BARU -->
+  <section id="layanan" aria-labelledby="h-layanan">
+    <span class="eyebrow">Layanan personal</span>
+    <h2 id="h-layanan">Interview, revenue-share, dan teman ngobrol</h2>
+    <p class="lead">Tiga layanan yang dikerjakan langsung bersama Anda — harga jelas, syarat tertulis, tanpa janji berlebihan.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎤</div>
+        <h3>Asisten Simulasi Interview</h3>
+        <p>Grogi interview itu wajar — yang membedakan adalah persiapan. Simulasi sesuai posisi target Anda, lalu feedback tertulis: struktur jawaban, kejelasan, dan red flag yang harus diperbaiki.</p>
+        <ul>
+          <li>Bank Pertanyaan + Panduan Jawaban — <b>Rp29.000 / $3</b></li>
+          <li>Sesi simulasi 45 menit + feedback — <b>Rp49.000 / $5</b></li>
+          <li>Paket Siap Interview (3 sesi + bank pertanyaan + review CV) — <b>Rp129.000 / $12</b></li>
+          <li>Simulasi pitch bisnis 60 menit — <b>Rp149.000 / $15</b></li>
+        </ul>
+        <p>Kirim lowongan/posisi target, jadwal disepakati (WIB), feedback maksimal 1×24 jam. Ini latihan, bukan jaminan diterima — dan kami tidak membuatkan pengalaman palsu, kami bantu menyampaikan pengalaman asli Anda dengan lebih jelas.</p>
+        <button class="btn ghost small" type="button" data-checkout="Asisten Simulasi Interview">Mulai Latihan</button>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📈</div>
+        <h3>Jasa Editing Persentase</h3>
+        <p>Konten Anda sudah menghasilkan tapi biaya editing tetap terasa berat? Kami edit dulu, dibayar dari hasilnya.</p>
+        <ul>
+          <li>Bagi hasil <b>10–20%</b> dari pendapatan bersih konten hasil editan kami — persentase final tertulis sebelum mulai</li>
+          <li>Masa percobaan 4 video pertama</li>
+          <li>Laporan pendapatan transparan tiap periode; pembayaran maks. 7 hari setelah laporan</li>
+          <li>Akun &amp; channel tetap milik Anda; kami tidak meminta password monetisasi</li>
+          <li>Berhenti kapan saja (pemberitahuan 7 hari)</li>
+        </ul>
+        <p>Syarat: pendapatan konten rata-rata minimal Rp500.000/bulan atau jalur affiliate/penjualan yang jelas, konten legal sesuai kebijakan platform. Tidak ada jaminan viral — yang kami jamin edit rapi, caption jelas, hook kuat, jadwal konsisten.</p>
+        <button class="btn ghost small" type="button" data-checkout="Jasa Editing Persentase">Ajukan Kerja Sama</button>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">💬</div>
+        <h3>Teman Curhat &amp; Ngobrol Nyaman</h3>
+        <p>Kadang yang dibutuhkan bukan solusi, tapi teman ngobrol yang benar-benar mendengarkan. Cerita soal kerja, usaha, keluarga, atau sekadar melepas penat — tanpa menghakimi.</p>
+        <ul>
+          <li>Sesi chat 30 menit — <b>Rp25.000 / $3</b></li>
+          <li>Sesi chat 60 menit — <b>Rp45.000 / $5</b></li>
+          <li>Paket mingguan 3×45 menit — <b>Rp99.000 / $9</b></li>
+        </ul>
+        <p><b>Batasan jelas:</b> ini bukan terapi, bukan konseling psikologis, dan bukan layanan medis/krisis. Kami bukan psikolog dan tidak memberi diagnosis. Jika Anda dalam keadaan darurat atau ingin menyakiti diri sendiri, segera hubungi <b>112</b>, IGD terdekat, atau profesional kesehatan jiwa. Isi obrolan bersifat privat dan tidak dibagikan ke siapa pun.</p>
+        <button class="btn ghost small" type="button" data-checkout="Teman Curhat & Ngobrol Nyaman">Mulai Ngobrol</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- CARA ORDER -->
+  <section aria-labelledby="h-cara">
+    <span class="eyebrow">Cara order</span>
+    <h2 id="h-cara">Tiga langkah, tanpa ribet</h2>
+    <p class="lead">Transparan dari awal: harga jelas, sample bisa dilihat dulu, dan pembayaran jasa dilindungi escrow platform.</p>
+    <div class="steps">
+      <div class="step"><h3>Pilih &amp; lihat sample</h3><p>Pilih produk atau jasa, minta sample gratis untuk memastikan cocok dengan kebutuhan Anda.</p></div>
+      <div class="step"><h3>Checkout aman</h3><p>Produk digital via Lynk.id/Mayar; jasa via Fiverr/Projects.co.id ber-escrow. Tidak ada transfer ke rekening pribadi untuk jasa.</p></div>
+      <div class="step"><h3>Terima &amp; revisi</h3><p>File produk terkirim otomatis. Hasil jasa bisa direvisi sesuai paket sampai sesuai brief awal.</p></div>
+    </div>
+  </section>
+
+  <!-- PORTOFOLIO -->
+  <section id="portofolio" aria-labelledby="h-porto">
+    <span class="eyebrow">Portofolio</span>
+    <h2 id="h-porto">Sample karya asli</h2>
+    <p class="lead">Contoh desain yang benar-benar kami buat — gaya yang sama bisa diterapkan untuk channel atau usaha Anda.</p>
+    <div class="pf">
+      <figure><img src="assets/thumbnail-1.png" alt="Sample thumbnail video dengan teks besar kontras tinggi" loading="lazy"><figcaption><b>Thumbnail video</b>Teks besar, kontras tinggi, terbaca di HP.</figcaption></figure>
+      <figure><img src="assets/thumbnail-2.png" alt="Sample thumbnail video variasi kedua" loading="lazy"><figcaption><b>Thumbnail variasi</b>Gaya berbeda untuk seri konten.</figcaption></figure>
+      <figure><img src="assets/poster-jasa-1.png" alt="Poster promosi jasa editing" loading="lazy"><figcaption><b>Poster jasa</b>Materi promosi siap posting.</figcaption></figure>
+      <figure><img src="assets/poster-promo-1.png" alt="Poster promo produk digital" loading="lazy"><figcaption><b>Poster promo</b>Untuk bundle dan penawaran musiman.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- SAMPLE + GARANSI -->
+  <section id="sample" aria-labelledby="h-sample">
+    <span class="eyebrow">Tanpa risiko</span>
+    <h2 id="h-sample">Sample gratis &amp; garansi kami</h2>
+    <p class="lead">Kami toko baru dan tidak membuat testimoni palsu. Kepercayaan dibangun dengan bukti: lihat dulu, baru bayar.</p>
+    <div class="guarantee">
+      <article class="card"><div class="icon" aria-hidden="true">🎁</div><h3>Sample gratis</h3><p>Minta potongan e-book, 1 sheet template, atau 5 prompt contoh sebelum membeli. Gratis, tanpa kewajiban.</p><a class="btn ghost small" href="mailto:oxhanzo@gmail.com?subject=Minta%20sample%20gratis%20sanzou0">Minta via Email</a></article>
+      <article class="card"><div class="icon" aria-hidden="true">🛡️</div><h3>Garansi file</h3><p>File rusak atau tidak bisa dibuka? Kami kirim ulang versi yang benar, gratis.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🔁</div><h3>Garansi revisi jasa</h3><p>Hasil jasa direvisi sesuai paket dan brief awal sampai Anda terima.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🔒</div><h3>Escrow platform</h3><p>Order jasa lewat Fiverr/Projects.co.id: dana ditahan platform, cair setelah Anda setujui hasil.</p></article>
+    </div>
+    <p class="note"><b>Soal testimoni:</b> belum ada testimoni pembeli karena toko ini baru dibuka — dan kami tidak akan mengarangnya. Testimoni asli pembeli pertama akan tampil di halaman ini apa adanya.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="h-faq">
+    <span class="eyebrow">FAQ</span>
+    <h2 id="h-faq">Pertanyaan yang sering ditanyakan</h2>
+    <p class="lead">Belum terjawab? Email <a href="mailto:oxhanzo@gmail.com">oxhanzo@gmail.com</a> — dibalas pada jam kerja WIB.</p>
+    <details><summary>Bagaimana cara membeli produk digital?</summary><p>Klik tombol beli pada produk, selesaikan checkout di Lynk.id/Mayar, dan file terkirim otomatis ke email Anda. Selama link checkout belum aktif, order manual via email juga bisa.</p></details>
+    <details><summary>Boleh menjual ulang produknya?</summary><p>Tidak. Lisensi untuk pemakaian pribadi dan usaha Anda sendiri. Menjual ulang file-nya melanggar lisensi. Paket langganan Bisnis mencakup pemakaian tim kecil sampai 5 orang.</p></details>
+    <details><summary>Langganan bisa berhenti kapan saja?</summary><p>Bisa. Tidak ada kontrak jangka panjang. File yang sudah Anda unduh selama berlangganan tetap bisa Anda pakai setelah berhenti.</p></details>
+    <details><summary>Bagaimana garansi revisi jasa bekerja?</summary><p>Setiap paket jasa mencantumkan jumlah revisi di awal. Selama permintaan revisi sesuai brief awal, kami kerjakan sampai Anda terima. Perubahan brief besar di tengah jalan dibicarakan dulu biayanya — tidak ada biaya kejutan.</p></details>
+    <details><summary>Apakah pembayaran jasa aman?</summary><p>Order jasa diarahkan ke Fiverr atau Projects.co.id yang memakai escrow: dana Anda ditahan platform dan baru cair ke kami setelah Anda menyetujui hasilnya.</p></details>
+    <details><summary>Jasa AI UMKM, nomor WhatsApp saya aman?</summary><p>Nomor tetap milik Anda dan kami tidak meminta password. Chatbot menjawab pertanyaan umum (harga, jam buka, cara order); komplain dan negosiasi khusus diteruskan ke Anda. Biaya platform pihak ketiga bila ada dibayar langsung oleh Anda, transparan di awal.</p></details>
+    <details><summary>Voiceover-nya suara manusia atau AI?</summary><p>Suara AI, dinyatakan apa adanya dan diberi label konten AI bila platform mewajibkan. Naskah bisa dari Anda atau kami bantu susun, subtitle Indonesia/Inggris sinkron termasuk file .srt.</p></details>
+    <details><summary>Bisa minta sample dulu?</summary><p>Bisa, dan kami anjurkan. Email kami sebutkan produk yang diminati, sample dikirim gratis tanpa kewajiban membeli.</p></details>
+    <details><summary>Simulasi interview-nya seperti apa?</summary><p>Anda kirim posisi target/lowongan, kami jadwalkan sesi 45 menit via chat/video yang berjalan seperti interview sungguhan, lalu feedback tertulis dikirim maksimal 1×24 jam. Ada juga bank pertanyaan Rp29.000 untuk latihan mandiri. Ini latihan, bukan jaminan diterima kerja.</p></details>
+    <details><summary>Editing persentase, syaratnya apa?</summary><p>Konten Anda sudah menghasilkan minimal rata-rata Rp500.000/bulan (monetisasi/affiliate/penjualan). Kami edit tanpa biaya di muka, dibayar 10–20% dari pendapatan bersih konten hasil editan kami, dengan laporan transparan dan kesepakatan tertulis. Akun tetap milik Anda.</p></details>
+    <details><summary>Teman curhat ini terapi?</summary><p>Bukan. Ini sesi ngobrol suportif untuk didengarkan, bukan terapi/konseling psikologis dan bukan layanan krisis. Untuk keadaan darurat hubungi 112 atau profesional kesehatan jiwa. Isi obrolan privat.</p></details>
+  </section>
+
+  <div class="cta">
+    <h2>Mulai dari sample gratis hari ini</h2>
+    <p>Lihat kualitasnya dulu, putuskan kemudian. Atau langsung ambil bundle semua produk dan hemat paling banyak.</p>
+    <div class="hero-cta" style="justify-content:center;margin:0">
+      <a class="btn" href="mailto:oxhanzo@gmail.com?subject=Minta%20sample%20gratis%20sanzou0">Minta Sample Gratis</a>
+      <button class="btn ghost" type="button" data-checkout="Bundle Semua Produk Rp99.000">Ambil Bundle Rp99.000</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 sanzou0 (Muplih) • Bogor, Jawa Barat, Indonesia</div>
+    <div><a href="mailto:oxhanzo@gmail.com">oxhanzo@gmail.com</a> • Produk original berbahasa Indonesia</div>
+  </div>
+</footer>
+
+<dialog id="checkoutDialog" aria-labelledby="dlgTitle">
+  <h3 id="dlgTitle">Checkout segera aktif</h3>
+  <p id="dlgBody">Link checkout Lynk.id/Mayar untuk item ini sedang disiapkan. Untuk order sekarang, email kami dan sebutkan item-nya — dibalas pada jam kerja WIB.</p>
+  <p><a class="btn block" id="dlgMail" href="mailto:oxhanzo@gmail.com">Order via Email</a></p>
+  <p><button class="btn ghost block" type="button" id="dlgClose">Tutup</button></p>
+</dialog>
+
+<script>
+const PRODUCTS=[
+ {name:"Bundle Semua Produk",cat:"produktivitas",icon:"🎁",price:"Rp99.000",old:"Rp273.000",desc:"Sembilan produk digital sekaligus — cara paling hemat untuk mulai.",featured:true,badge:"Hemat 64%"},
+ {name:"Template Excel Tracker Budget",cat:"keuangan",icon:"📊",price:"Rp39.000",desc:"Target tabungan, budget bulanan, pipeline order — formula otomatis, tinggal isi."},
+ {name:"Template Notion Pusat Kendali Freelance",cat:"produktivitas",icon:"🧭",price:"Rp39.000",desc:"Proyek, keuangan, konten, dan klien dalam satu dashboard rapi."},
+ {name:"Modul Edit Video Pendek 7 Hari",cat:"karier",icon:"🎬",price:"Rp49.000",desc:"Dari nol sampai siap terima order editing, lengkap dengan penilaian akhir."},
+ {name:"E-book: Dari Nol Sampai Order Pertama",cat:"karier",icon:"📘",price:"Rp29.000",desc:"8 bab + rencana aksi 30 hari untuk freelance pemula."},
+ {name:"Template Invoice + Kas UMKM",cat:"keuangan",icon:"🧾",price:"Rp29.000",desc:"Invoice, kas harian, hitung HPP dan harga jual — tanpa ribet."},
+ {name:"Pack Prompt AI Bahasa Indonesia",cat:"kreatif",icon:"🤖",price:"Rp25.000",desc:"Prompt jualan, konten, CV, dan admin. Salin, isi, tempel, jadi."},
+ {name:"Pack Thumbnail & Poster",cat:"kreatif",icon:"🖼️",price:"Rp25.000",desc:"Desain 1280×720 siap edit untuk channel dan promosi usaha."},
+ {name:"Template CV ATS + Surat Lamaran",cat:"karier",icon:"📄",price:"Rp19.000",desc:"Format satu kolom ramah ATS + checklist kata kunci lowongan."},
+ {name:"Planner 30 Hari + Budget",cat:"produktivitas",icon:"🗓️",price:"Rp19.000",desc:"Target, jadwal, habit, review mingguan, dan checklist acara."},
+ {name:"Bank Pertanyaan Interview + Panduan Jawaban",cat:"karier",icon:"🎤",price:"Rp29.000",desc:"120+ pertanyaan HR/teknis/bisnis, kerangka jawaban STAR, checklist persiapan. Pasangan sesi simulasi interview."},
+ {name:"Template Konten Kreator 30 Hari",cat:"kreatif",icon:"📅",price:"Rp39.000",desc:"30 hari ide + hook 3 detik + CTA siap eksekusi. Berhenti buntu di hari ke-4."},
+ {name:"Template Undangan Digital Nikah & Acara",cat:"kreatif",icon:"💌",price:"Rp49.000",desc:"Countdown, peta, amplop digital, RSVP WhatsApp — elegan dibuka dari HP tamu."},
+ {name:"Planner Keuangan Keluarga & Persiapan Nikah",cat:"keuangan",icon:"💍",price:"Rp39.000",desc:"Budget 9 kategori + checklist 6 bulan sampai hari H. Nikah tenang, dompet aman."},
+ {name:"Kelas Mini 7 Hari: AI untuk Jualan & Freelance",cat:"karier",icon:"🎓",price:"Rp99.000",desc:"Satu keterampilan per hari, langsung praktik: prompt, konten, toko digital, gig pertama."},
+ {name:"Bank Judul + Hook YouTube",cat:"kreatif",icon:"▶️",price:"Rp29.000",desc:"Judul yang diklik tanpa clickbait menipu + hook 30 detik pertama. Pasangan pack thumbnail bulanan."}
+];
+const grid=document.getElementById('products');
+function render(filter){
+  grid.innerHTML=PRODUCTS
+    .filter(p=>filter==='semua'||p.cat===filter)
+    .map(p=>`<article class="card${p.featured?' featured':''}">
+      ${p.badge?`<span class="badge">${p.badge}</span>`:''}
+      <div class="icon" aria-hidden="true">${p.icon}</div>
+      <h3>${p.name}</h3>
+      <p>${p.desc}</p>
+      <div class="price">${p.price}${p.old?` <small><s>${p.old}</s></small>`:''}</div>
+      <button class="btn ${p.featured?'':'ghost'} small" type="button" data-checkout="${p.name} ${p.price}">Beli Sekarang</button>
+    </article>`).join('');
+  bindCheckout();
+}
+const dlg=document.getElementById('checkoutDialog');
+function bindCheckout(){
+  document.querySelectorAll('[data-checkout]').forEach(el=>{
+    el.onclick=()=>{
+      const item=el.getAttribute('data-checkout');
+      document.getElementById('dlgBody').textContent=
+        `Checkout Lynk.id/Mayar untuk "${item}" sedang disiapkan. Untuk order sekarang, email kami dan sebutkan item-nya — dibalas pada jam kerja WIB.`;
+      document.getElementById('dlgMail').href=
+        'mailto:oxhanzo@gmail.com?subject='+encodeURIComponent('Order: '+item);
+      if(typeof dlg.showModal==='function'){dlg.showModal();}
+      else{window.location.href=document.getElementById('dlgMail').href;}
+    };
+  });
+}
+document.getElementById('dlgClose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+document.querySelectorAll('.filters button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed','false'));
+    btn.setAttribute('aria-pressed','true');
+    render(btn.dataset.filter);
+  });
+});
+render('semua');
+</script>
+</body>
+</html>
