@@ -199,7 +199,7 @@ dialog p{color:var(--mut)}
       <button type="button" data-filter="aplikasi" aria-pressed="false">Aplikasi</button>
     </div>
     <div class="grid" id="products"></div>
-    <p class="note"><b>Cara beli:</b> klik tombol produk → checkout aman di <b>Lynk.id / Mayar</b> (link checkout aktif menyusul saat toko terverifikasi) → file terkirim otomatis ke email Anda. Lisensi pemakaian pribadi/usaha pembeli; dilarang menjual ulang file-nya.</p>
+    <p class="note"><b>Cara beli:</b> klik tombol produk → checkout aman di <b>Lynk.id / Mayar</b> (link checkout aktif menyusul saat toko terverifikasi) → sementara order/sample gratis lewat WhatsApp, file dikirim setelah pembayaran terkonfirmasi. Lisensi pemakaian pribadi/usaha pembeli; dilarang menjual ulang file-nya.</p>
   </section>
 
   <!-- LANGGANAN -->
@@ -360,7 +360,7 @@ dialog p{color:var(--mut)}
     <span class="eyebrow">FAQ</span>
     <h2 id="h-faq">Pertanyaan yang sering ditanyakan</h2>
     <p class="lead">Belum terjawab? Email <a href="mailto:oxhanzo@gmail.com">oxhanzo@gmail.com</a> — dibalas pada jam kerja WIB.</p>
-    <details><summary>Bagaimana cara membeli produk digital?</summary><p>Klik tombol beli pada produk, selesaikan checkout di Lynk.id/Mayar, dan file terkirim otomatis ke email Anda. Selama link checkout belum aktif, order manual via email juga bisa.</p></details>
+    <details><summary>Bagaimana cara membeli produk digital?</summary><p>Klik tombol beli pada produk, selesaikan checkout di Lynk.id/Mayar, dan file terkirim otomatis ke email Anda. Selama link checkout belum aktif, order manual via WhatsApp (tombol di tiap produk) atau email juga bisa.</p></details>
     <details><summary>Boleh menjual ulang produknya?</summary><p>Tidak. Lisensi untuk pemakaian pribadi dan usaha Anda sendiri. Menjual ulang file-nya melanggar lisensi. Paket langganan Bisnis mencakup pemakaian tim kecil sampai 5 orang.</p></details>
     <details><summary>Langganan bisa berhenti kapan saja?</summary><p>Bisa. Tidak ada kontrak jangka panjang. File yang sudah Anda unduh selama berlangganan tetap bisa Anda pakai setelah berhenti.</p></details>
     <details><summary>Bagaimana garansi revisi jasa bekerja?</summary><p>Setiap paket jasa mencantumkan jumlah revisi di awal. Selama permintaan revisi sesuai brief awal, kami kerjakan sampai Anda terima. Perubahan brief besar di tengah jalan dibicarakan dulu biayanya — tidak ada biaya kejutan.</p></details>
@@ -392,8 +392,9 @@ dialog p{color:var(--mut)}
 
 <dialog id="checkoutDialog" aria-labelledby="dlgTitle">
   <h3 id="dlgTitle">Checkout segera aktif</h3>
-  <p id="dlgBody">Link checkout Lynk.id/Mayar untuk item ini sedang disiapkan. Untuk order sekarang, email kami dan sebutkan item-nya — dibalas pada jam kerja WIB.</p>
-  <p><a class="btn block" id="dlgMail" href="mailto:oxhanzo@gmail.com">Order via Email</a></p>
+  <p id="dlgBody">Link checkout Lynk.id/Mayar untuk item ini sedang disiapkan. Untuk order sekarang, chat WhatsApp kami dan sebutkan item-nya — sample gratis dulu juga bisa.</p>
+  <p><a class="btn block" id="dlgWa" href="https://wa.me/6285880657623" target="_blank" rel="noopener">Order via WhatsApp</a></p>
+  <p><a class="btn ghost block" id="dlgMail" href="mailto:oxhanzo@gmail.com">Order via Email</a></p>
   <p><button class="btn ghost block" type="button" id="dlgClose">Tutup</button></p>
 </dialog>
 
@@ -441,9 +442,11 @@ function bindCheckout(){
     el.onclick=()=>{
       const item=el.getAttribute('data-checkout');
       document.getElementById('dlgBody').textContent=
-        `Checkout Lynk.id/Mayar untuk "${item}" sedang disiapkan. Untuk order sekarang, email kami dan sebutkan item-nya — dibalas pada jam kerja WIB.`;
+        `Checkout Lynk.id/Mayar untuk "${item}" sedang disiapkan. Untuk order sekarang, chat WhatsApp kami — sample gratis dulu juga bisa.`;
       document.getElementById('dlgMail').href=
         'mailto:oxhanzo@gmail.com?subject='+encodeURIComponent('Order: '+item);
+      document.getElementById('dlgWa').href=
+        'https://wa.me/6285880657623?text='+encodeURIComponent('Halo, saya mau order/sample gratis: '+item);
       if(typeof dlg.showModal==='function'){dlg.showModal();}
       else{window.location.href=document.getElementById('dlgMail').href;}
     };
