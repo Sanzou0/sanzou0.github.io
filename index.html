@@ -166,7 +166,7 @@ dialog p{color:var(--mut)}
         <a class="btn ghost" href="#sample">Minta Sample Gratis</a>
       </div>
       <div class="trust" aria-label="Ringkasan kepercayaan">
-        <div><b>16 produk</b>siap unduh</div>
+        <div><b>21 produk</b>siap unduh</div>
         <div><b>Sample gratis</b>sebelum beli</div>
         <div><b>Garansi revisi</b>untuk jasa</div>
         <div><b>Escrow</b>via platform</div>
@@ -182,7 +182,7 @@ dialog p{color:var(--mut)}
   </div>
 
   <div class="strip" aria-hidden="true">
-    <span>Template Excel</span><span>Notion</span><span>CV ATS</span><span>Prompt AI</span><span>Edit Video</span><span>Thumbnail</span><span>Website</span><span>AI Automation</span><span>Simulasi Interview</span><span>Editing Persentase</span><span>Teman Curhat</span><span>AI UMKM</span><span>Undangan Digital</span><span>Planner Nikah</span><span>Kelas Mini 7 Hari</span><span>Voiceover AI</span>
+    <span>Template Excel</span><span>Notion</span><span>CV ATS</span><span>Prompt AI</span><span>Edit Video</span><span>Thumbnail</span><span>Website</span><span>AI Automation</span><span>Simulasi Interview</span><span>Editing Persentase</span><span>Teman Curhat</span><span>AI UMKM</span><span>Undangan Digital</span><span>Planner Nikah</span><span>Kelas Mini 7 Hari</span><span>Voiceover AI</span><span>Aplikasi UMKM</span><span>Kalkulator HPP</span><span>Budget Nikah</span><span>Generator Caption</span><span>Pomodoro</span><span>Invoice</span>
   </div>
 
   <!-- KATALOG -->
@@ -196,6 +196,7 @@ dialog p{color:var(--mut)}
       <button type="button" data-filter="produktivitas" aria-pressed="false">Produktivitas</button>
       <button type="button" data-filter="karier" aria-pressed="false">Karier &amp; Edukasi</button>
       <button type="button" data-filter="kreatif" aria-pressed="false">Kreatif &amp; AI</button>
+      <button type="button" data-filter="aplikasi" aria-pressed="false">Aplikasi</button>
     </div>
     <div class="grid" id="products"></div>
     <p class="note"><b>Cara beli:</b> klik tombol produk → checkout aman di <b>Lynk.id / Mayar</b> (link checkout aktif menyusul saat toko terverifikasi) → file terkirim otomatis ke email Anda. Lisensi pemakaian pribadi/usaha pembeli; dilarang menjual ulang file-nya.</p>
@@ -413,7 +414,12 @@ const PRODUCTS=[
  {name:"Template Undangan Digital Nikah & Acara",cat:"kreatif",icon:"💌",price:"Rp49.000",desc:"Countdown, peta, amplop digital, RSVP WhatsApp — elegan dibuka dari HP tamu."},
  {name:"Planner Keuangan Keluarga & Persiapan Nikah",cat:"keuangan",icon:"💍",price:"Rp39.000",desc:"Budget 9 kategori + checklist 6 bulan sampai hari H. Nikah tenang, dompet aman."},
  {name:"Kelas Mini 7 Hari: AI untuk Jualan & Freelance",cat:"karier",icon:"🎓",price:"Rp99.000",desc:"Satu keterampilan per hari, langsung praktik: prompt, konten, toko digital, gig pertama."},
- {name:"Bank Judul + Hook YouTube",cat:"kreatif",icon:"▶️",price:"Rp29.000",desc:"Judul yang diklik tanpa clickbait menipu + hook 30 detik pertama. Pasangan pack thumbnail bulanan."}
+ {name:"Bank Judul + Hook YouTube",cat:"kreatif",icon:"▶️",price:"Rp29.000",desc:"Judul yang diklik tanpa clickbait menipu + hook 30 detik pertama. Pasangan pack thumbnail bulanan."},
+ {name:"Aplikasi Kalkulator HPP UMKM",cat:"aplikasi",icon:"🧮",price:"Rp29.000",desc:"Hitung HPP, harga jual + margin + fee marketplace, laba/unit, dan titik impas. Offline, data di perangkat Anda."},
+ {name:"Aplikasi Tracker Budget Nikah",cat:"aplikasi",icon:"💍",price:"Rp29.000",desc:"Budget per kategori, pembayaran vendor, dan tabungan per bulan sampai hari H. Bisa unduh CSV."},
+ {name:"Aplikasi Generator Caption & Hashtag",cat:"aplikasi",icon:"✍️",price:"Rp25.000",desc:"5 variasi caption jualan + hashtag siap salin untuk Instagram, TikTok, WhatsApp, Facebook."},
+ {name:"Aplikasi Pomodoro + To-Do",cat:"aplikasi",icon:"🍅",price:"Rp19.000",desc:"Timer fokus + daftar tugas prioritas + statistik sesi hari ini. Kerja tuntas tanpa burnout."},
+ {name:"Aplikasi Konverter Invoice",cat:"aplikasi",icon:"🧾",price:"Rp29.000",desc:"Penawaran jadi invoice jadi kuitansi, diskon & pajak otomatis, cetak PDF, kirim via WhatsApp."}
 ];
 const grid=document.getElementById('products');
 function render(filter){
